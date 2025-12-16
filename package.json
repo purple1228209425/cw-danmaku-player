@@ -1,0 +1,40 @@
+{
+  "name": "cw-danmaku-player",
+  "version": "1.0.7",
+  "private": false,
+  "type": "module",
+  "files": [
+    "dist",
+    "README.md",
+    "README_CN.md",
+    "preview.png"
+  ],
+  "main": "./dist/cw-danmaku-player.umd.js",
+  "module": "./dist/cw-danmaku-player.es.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/cw-danmaku-player.es.js",
+      "require": "./dist/cw-danmaku-player.umd.js"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.2",
+    "@vitejs/plugin-vue": "^6.0.3",
+    "sass-embedded": "^1.83.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "vite-plugin-css-injected-by-js": "^3.5.2",
+    "vite-plugin-dts": "^4.5.4",
+    "vue": "^3.5.25"
+  }
+}
